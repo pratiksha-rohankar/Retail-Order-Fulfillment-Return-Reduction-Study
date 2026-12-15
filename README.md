@@ -1,4 +1,4 @@
-# Online Retail Return Risk & Profitability Analysis
+# Retail Order Fulfillment & Return Reduction Study
 
 An end-to-end retail analytics project using **Excel, SQL, and Power BI** to analyse product returns, measure revenue loss, and identify high-return products, customers, and countries.
 
